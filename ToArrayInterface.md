@@ -1,4 +1,5 @@
-##### Notice: Wiki was automatic generated from project sources as project API documentation. Do not edit manually!# Imponeer\ToArrayInterface  
+##### Notice: Wiki was automatic generated from project sources as project API documentation. Do not edit manually!
+# Imponeer\ToArrayInterface  
 
 Interface to define how object should be converted to array
 
