@@ -1,5 +1,5 @@
 ##### Notice: Wiki was automatic generated from project sources as project API documentation. Do not edit manually!
-# Imponeer\ToArrayInterface  
+# Imponeer\ToArrayInterface
 
 Interface to define how object should be converted to array
 
@@ -16,7 +16,7 @@ Interface to define how object should be converted to array
 
 
 
-### ToArrayInterface::toArray  
+### ToArrayInterface::toArray
 
 **Description**
 
@@ -24,9 +24,9 @@ Interface to define how object should be converted to array
 public toArray (void)
 ```
 
-Converts object to array 
+Converts object to array
 
- 
+
 
 **Parameters**
 
